@@ -1,1 +1,1 @@
-## welcome to the Team spirit wiki , this is the best wiki ever!
+## Welcome to the Team Spirit wiki , this is the best wiki ever!

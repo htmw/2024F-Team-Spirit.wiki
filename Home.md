@@ -14,13 +14,13 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sandhya.jpeg" width="250"><br />Sandhya Reddy Kallem (<a href="mailto:sandhya@pace.edu">sandhya@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Dhruv.jpeg" width="250"><br />Dhruv Maheshbhai Ranpariya (<a href="mailto:dhruv@pace.edu">dhruv@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Yashwantha.jpeg" width="250"><br />Yashwantha Thalla (<a href="mailto:yashwantha@pace.edu">yashwantha@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sandhya.jpeg" width="250"><br />Sandhya Reddy Kallem </td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Dhruv.jpeg" width="250"><br />Dhruv Maheshbhai Ranpariya </td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Yashwantha.jpeg" width="250"><br />Yashwantha Thalla </td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Hema.jpeg" width="250"><br />Hema Durga Prasad Chittala (<a href="mailto:hema@pace.edu">hema@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sravan.jpeg" width="250"><br />Sravan Kumar Ganji (<a href="mailto:sravan@pace.edu">sravan@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Hema.jpeg" width="250"><br />Hema Durga Prasad Chittala </td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sravan.jpeg" width="250"><br />Sravan Kumar Ganji</td>
   </tr>
 </table>
 

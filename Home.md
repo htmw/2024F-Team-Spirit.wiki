@@ -14,7 +14,7 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sandhya.jpeg" width="250"><br />Sandhya Reddy Kallem </td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sandy.jpg" width="250"><br />Sandhya Reddy Kallem </td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Dhruv.jpeg" width="250"><br />Dhruv Maheshbhai Ranpariya </td>
     <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Yashwantha.jpeg" width="250"><br />Yashwantha Thalla </td>
   </tr>

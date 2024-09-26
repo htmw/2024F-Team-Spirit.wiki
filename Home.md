@@ -1,3 +1,93 @@
-## Welcome to the Team Spirit wiki , this is the best wiki ever!
+# SentimentPulse - Pace University Capstone Project
 
-Live Website: coming soon.....
+***
+
+## Project Description
+
+The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sentiment analysis, for traders and investors in the stock market. It pulls news from various sources and analyzes the sentiment for each article-positive, negative, or neutral. SentimentPulse enables filtering on sentiments, relevance, and stock symbols, hence placing him in a better position compared to normal news sites or manual research, for swift yet strategic trading decisions. It puts together news regarding the stock market in one place and gives sentiment insight with the use of AI, hence enhancing decision-making accuracy in a time-saving manner for users.
+
+
+[View Project Description as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Project%20Description.pdf) | [Download Project Description as Word Document](https://github.com/htmw/2024F-Team-Spirit/blob/main/Project%20Description.docx)
+***
+
+## Team Members
+
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sandhya.jpeg" width="250"><br />Sandhya Reddy Kallem (<a href="mailto:sandhya@pace.edu">sandhya@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Dhruv.jpeg" width="250"><br />Dhruv Maheshbhai Ranpariya (<a href="mailto:dhruv@pace.edu">dhruv@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Yashwantha.jpeg" width="250"><br />Yashwantha Thalla (<a href="mailto:yashwantha@pace.edu">yashwantha@pace.edu</a>)</td>
+  </tr>
+  <tr>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Hema.jpeg" width="250"><br />Hema Durga Prasad Chittala (<a href="mailto:hema@pace.edu">hema@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sravan.jpeg" width="250"><br />Sravan Kumar Ganji (<a href="mailto:sravan@pace.edu">sravan@pace.edu</a>)</td>
+  </tr>
+</table>
+
+***
+
+
+### Languages and Tools
+<p align="center">
+  <!-- Backend -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" width="60" height="60"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="ExpressJS" width="60" height="60"/>
+  
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  
+  <!-- Frontend -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="ReactJS" width="60" height="60"/>
+  
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  
+  <!-- Database -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="60" height="60"/>
+  
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  
+  <!-- API -->
+  <img src="https://img.icons8.com/color/48/000000/api-settings.png" alt="NewsAPI" width="60" height="60"/>
+  
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  
+  <!-- Cloud Hosting -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" alt="GCP" width="60" height="60"/>
+  
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  
+  <!-- Machine Learning -->
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="60" height="60"/>
+  <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Huggingface" width="60" height="60"/>
+</p>
+
+ 
+***
+
+
+## CS691 - Fall 2022 Deliverables
+
+
+### Presentations (Sprint Reviews)
+1. [Watch Deliverable 0 Presentation Video](https://youtu.be/YZHZJqh8kxU) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%200%20Presentation.mp4">Download Deliverable 0 Video</a>
+<br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%200.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%200.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+
+
+### Retrospective
+1. [Watch Deliverable 0 Retrospective Video](https://youtu.be/Zk-C3gfw-lc) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%200%20Retrospective.mp4">Download Deliverable 0 Retrospective Video</a>
+### Team Working Agreement
+
+[Team Working Agreement as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Team%20Agreement.docx) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Team%20Agreement.pdf">Download Team Working Agreement as Word Document</a>
+
+
+***
+
+
+## Additional Project Artifacts
+
+### Product Personas
+[Persona 1](https://github.com/htmw/2024F-Team-Spirit/blob/main/persona%201.png)
+<br/>
+[Persona 2](https://github.com/htmw/2024F-Team-Spirit/blob/main/persona%202.png)
+<br/> 
+[Persona 3](https://github.com/htmw/2024F-Team-Spirit/blob/main/persona%203.png)

@@ -28,92 +28,61 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 
 
 ### Languages and Tools
-<style>
-  .tech-category {
-    font-size: 1.2em;
-    font-weight: bold;
-    margin-bottom: 10px;
-  }
 
-  .tech-container {
-    text-align: center;
-    padding: 20px;
-  }
-
-  .tech-container img {
-    margin: 10px;
-    transition: transform 0.3s ease;
-  }
-
-  .tech-container img:hover {
-    transform: scale(1.1);
-  }
-
-  .tech-name {
-    display: block;
-    margin-top: 5px;
-    font-size: 0.9em;
-  }
-
-  .spacer {
-    margin: 40px 0;
-  }
-</style>
-
-<p align="center" class="tech-container">
+<p align="center">
   <!-- Backend -->
-  <span class="tech-category">Backend:</span>
+  <strong style="font-size: 1.2em;">Backend:</strong>
   <br />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" width="60" height="60"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="ExpressJS" width="60" height="60"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" width="60" height="60" style="margin: 10px;"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="ExpressJS" width="60" height="60" style="margin: 10px;"/>
   <br />
-  <span class="tech-name">Flask &nbsp;&nbsp;&nbsp;&nbsp; ExpressJS</span>
+  <span style="font-size: 0.9em; margin-top: 5px; display: block;">Flask &nbsp;&nbsp;&nbsp;&nbsp; ExpressJS</span>
   
-  <div class="spacer"></div>
+  <div style="margin: 40px 0;"></div>
   
   <!-- Frontend -->
-  <span class="tech-category">Frontend:</span>
+  <strong style="font-size: 1.2em;">Frontend:</strong>
   <br />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="ReactJS" width="60" height="60"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="ReactJS" width="60" height="60" style="margin: 10px;"/>
   <br />
-  <span class="tech-name">ReactJS</span>
+  <span style="font-size: 0.9em; margin-top: 5px; display: block;">ReactJS</span>
   
-  <div class="spacer"></div>
+  <div style="margin: 40px 0;"></div>
   
   <!-- Database -->
-  <span class="tech-category">Database:</span>
+  <strong style="font-size: 1.2em;">Database:</strong>
   <br />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="60" height="60"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="60" height="60" style="margin: 10px;"/>
   <br />
-  <span class="tech-name">MongoDB</span>
+  <span style="font-size: 0.9em; margin-top: 5px; display: block;">MongoDB</span>
   
-  <div class="spacer"></div>
+  <div style="margin: 40px 0;"></div>
   
   <!-- API -->
-  <span class="tech-category">API:</span>
+  <strong style="font-size: 1.2em;">API:</strong>
   <br />
-  <img src="https://img.icons8.com/color/48/000000/api-settings.png" alt="NewsAPI" width="60" height="60"/>
+  <img src="https://img.icons8.com/color/48/000000/api-settings.png" alt="NewsAPI" width="60" height="60" style="margin: 10px;"/>
   <br />
-  <span class="tech-name">NewsAPI</span>
+  <span style="font-size: 0.9em; margin-top: 5px; display: block;">NewsAPI</span>
   
-  <div class="spacer"></div>
+  <div style="margin: 40px 0;"></div>
   
   <!-- Cloud Hosting -->
-  <span class="tech-category">Cloud Hosting:</span>
+  <strong style="font-size: 1.2em;">Cloud Hosting:</strong>
   <br />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" alt="GCP" width="60" height="60"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" alt="GCP" width="60" height="60" style="margin: 10px;"/>
   <br />
-  <span class="tech-name">Google Cloud Platform (GCP)</span>
+  <span style="font-size: 0.9em; margin-top: 5px; display: block;">Google Cloud Platform (GCP)</span>
   
-  <div class="spacer"></div>
+  <div style="margin: 40px 0;"></div>
   
   <!-- Machine Learning -->
-  <span class="tech-category">Machine Learning:</span>
+  <strong style="font-size: 1.2em;">Machine Learning:</strong>
   <br />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="60" height="60"/>
-  <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Huggingface" width="60" height="60"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="60" height="60" style="margin: 10px;"/>
+  <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Huggingface" width="60" height="60" style="margin: 10px;"/>
   <br />
-  <span class="tech-name">PyTorch &nbsp;&nbsp;&nbsp;&nbsp; Huggingface</span>
+  <span style="font-size: 0.9em; margin-top: 5px; display: block;">PyTorch &nbsp;&nbsp;&nbsp;&nbsp; Huggingface</span>
   
 </p>
 

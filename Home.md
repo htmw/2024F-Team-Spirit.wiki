@@ -28,62 +28,95 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 
 
 ### Languages and Tools
-<p align="center">
+<style>
+  .tech-category {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+
+  .tech-container {
+    text-align: center;
+    padding: 20px;
+  }
+
+  .tech-container img {
+    margin: 10px;
+    transition: transform 0.3s ease;
+  }
+
+  .tech-container img:hover {
+    transform: scale(1.1);
+  }
+
+  .tech-name {
+    display: block;
+    margin-top: 5px;
+    font-size: 0.9em;
+  }
+
+  .spacer {
+    margin: 40px 0;
+  }
+</style>
+
+<p align="center" class="tech-container">
   <!-- Backend -->
-  <strong>Backend:</strong>
+  <span class="tech-category">Backend:</span>
   <br />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" width="60" height="60"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="ExpressJS" width="60" height="60"/>
   <br />
-  <span>Flask &nbsp;&nbsp;&nbsp;&nbsp; ExpressJS</span>
+  <span class="tech-name">Flask &nbsp;&nbsp;&nbsp;&nbsp; ExpressJS</span>
   
-  <br /><br />
+  <div class="spacer"></div>
   
   <!-- Frontend -->
-  <strong>Frontend:</strong>
+  <span class="tech-category">Frontend:</span>
   <br />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="ReactJS" width="60" height="60"/>
   <br />
-  <span>ReactJS</span>
+  <span class="tech-name">ReactJS</span>
   
-  <br /><br />
+  <div class="spacer"></div>
   
   <!-- Database -->
-  <strong>Database:</strong>
+  <span class="tech-category">Database:</span>
   <br />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="60" height="60"/>
   <br />
-  <span>MongoDB</span>
+  <span class="tech-name">MongoDB</span>
   
-  <br /><br />
+  <div class="spacer"></div>
   
   <!-- API -->
-  <strong>API:</strong>
+  <span class="tech-category">API:</span>
   <br />
   <img src="https://img.icons8.com/color/48/000000/api-settings.png" alt="NewsAPI" width="60" height="60"/>
   <br />
-  <span>NewsAPI</span>
+  <span class="tech-name">NewsAPI</span>
   
-  <br /><br />
+  <div class="spacer"></div>
   
   <!-- Cloud Hosting -->
-  <strong>Cloud Hosting:</strong>
+  <span class="tech-category">Cloud Hosting:</span>
   <br />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" alt="GCP" width="60" height="60"/>
   <br />
-  <span>Google Cloud Platform (GCP)</span>
+  <span class="tech-name">Google Cloud Platform (GCP)</span>
   
-  <br /><br />
+  <div class="spacer"></div>
   
   <!-- Machine Learning -->
-  <strong>Machine Learning:</strong>
+  <span class="tech-category">Machine Learning:</span>
   <br />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="60" height="60"/>
   <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Huggingface" width="60" height="60"/>
   <br />
-  <span>PyTorch &nbsp;&nbsp;&nbsp;&nbsp; Huggingface</span>
+  <span class="tech-name">PyTorch &nbsp;&nbsp;&nbsp;&nbsp; Huggingface</span>
   
 </p>
+
 
  
 ***

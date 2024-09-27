@@ -30,34 +30,59 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 ### Languages and Tools
 <p align="center">
   <!-- Backend -->
+  <strong>Backend:</strong>
+  <br />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" width="60" height="60"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="ExpressJS" width="60" height="60"/>
+  <br />
+  <span>Flask &nbsp;&nbsp;&nbsp;&nbsp; ExpressJS</span>
   
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <br /><br />
   
   <!-- Frontend -->
+  <strong>Frontend:</strong>
+  <br />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="ReactJS" width="60" height="60"/>
+  <br />
+  <span>ReactJS</span>
   
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <br /><br />
   
   <!-- Database -->
+  <strong>Database:</strong>
+  <br />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="60" height="60"/>
+  <br />
+  <span>MongoDB</span>
   
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <br /><br />
   
   <!-- API -->
+  <strong>API:</strong>
+  <br />
   <img src="https://img.icons8.com/color/48/000000/api-settings.png" alt="NewsAPI" width="60" height="60"/>
+  <br />
+  <span>NewsAPI</span>
   
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <br /><br />
   
   <!-- Cloud Hosting -->
+  <strong>Cloud Hosting:</strong>
+  <br />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" alt="GCP" width="60" height="60"/>
+  <br />
+  <span>Google Cloud Platform (GCP)</span>
   
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <br /><br />
   
   <!-- Machine Learning -->
+  <strong>Machine Learning:</strong>
+  <br />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="60" height="60"/>
   <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Huggingface" width="60" height="60"/>
+  <br />
+  <span>PyTorch &nbsp;&nbsp;&nbsp;&nbsp; Huggingface</span>
+  
 </p>
 
  
@@ -77,8 +102,7 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 1. [Watch Deliverable 0 Retrospective Video](https://youtu.be/Zk-C3gfw-lc) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%200%20Retrospective.mp4">Download Deliverable 0 Retrospective Video</a>
 ### Team Working Agreement
 
-[Team Working Agreement as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Team%20Agreement.docx) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Team%20Agreement.pdf">Download Team Working Agreement as Word Document</a>
-
+[Team Working Agreement as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Team%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Team%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
 ***
 

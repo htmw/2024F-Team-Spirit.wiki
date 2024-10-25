@@ -31,6 +31,8 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 
 ### Languages and Tools
 
+### Languages and Tools
+
 <table style="width: 100%; text-align: center; border-collapse: collapse;">
 
   <!-- Table Headers -->
@@ -91,6 +93,7 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
   </tr>
 
 </table>
+
 
 
 ## CS691 - Fall 2022 Deliverables

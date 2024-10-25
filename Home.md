@@ -29,7 +29,8 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 
 ### Languages and Tools
 
-<div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 30px;">
+<div style="display: flex; flex-direction: row; justify-content: center; flex-wrap: wrap; gap: 30px;">
+  
   <!-- Backend -->
   <div style="border: 2px solid #ddd; border-radius: 10px; padding: 20px; width: 180px; text-align: center; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
     <strong style="font-size: 1.2em;">Backend</strong>
@@ -85,10 +86,8 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
     <br />
     <span style="font-size: 0.9em;">PyTorch &nbsp;&nbsp;&nbsp;&nbsp; Huggingface</span>
   </div>
+
 </div>
-
-***
-
 
 ## CS691 - Fall 2022 Deliverables
 

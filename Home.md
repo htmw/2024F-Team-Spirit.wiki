@@ -29,62 +29,12 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 
 ### Languages and Tools
 
-<div style="border: 3px solid #ddd; border-radius: 15px; padding: 30px; width: auto; margin: 20px auto; box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);">
+### Languages and Tools
 
-  <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
+| Backend | Frontend | Database | API | Cloud Hosting | Machine Learning |
+| ------- | -------- | -------- | --- | ------------- | ---------------- |
+| ![Flask](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg) <br> Flask | ![ReactJS](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg) <br> ReactJS | ![MongoDB](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg) <br> MongoDB | ![NewsAPI](https://img.icons8.com/color/48/000000/api-settings.png) <br> NewsAPI | ![GCP](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg) <br> GCP | ![PyTorch](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg) ![Huggingface](https://huggingface.co/front/assets/huggingface_logo-noborder.svg) <br> PyTorch & Huggingface |
 
-    <!-- Backend -->
-    <div style="border: 2px solid #ddd; border-radius: 10px; padding: 20px; width: 150px; text-align: center; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" width="60" height="60" />
-      <br />
-      <span style="font-size: 0.9em;">Flask</span>
-    </div>
-
-    <div style="border: 2px solid #ddd; border-radius: 10px; padding: 20px; width: 150px; text-align: center; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="ExpressJS" width="60" height="60" />
-      <br />
-      <span style="font-size: 0.9em;">ExpressJS</span>
-    </div>
-
-    <!-- Frontend -->
-    <div style="border: 2px solid #ddd; border-radius: 10px; padding: 20px; width: 150px; text-align: center; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="ReactJS" width="60" height="60" />
-      <br />
-      <span style="font-size: 0.9em;">ReactJS</span>
-    </div>
-
-    <!-- Database -->
-    <div style="border: 2px solid #ddd; border-radius: 10px; padding: 20px; width: 150px; text-align: center; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="60" height="60" />
-      <br />
-      <span style="font-size: 0.9em;">MongoDB</span>
-    </div>
-
-    <!-- API -->
-    <div style="border: 2px solid #ddd; border-radius: 10px; padding: 20px; width: 150px; text-align: center; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
-      <img src="https://img.icons8.com/color/48/000000/api-settings.png" alt="NewsAPI" width="60" height="60" />
-      <br />
-      <span style="font-size: 0.9em;">NewsAPI</span>
-    </div>
-
-    <!-- Cloud Hosting -->
-    <div style="border: 2px solid #ddd; border-radius: 10px; padding: 20px; width: 150px; text-align: center; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" alt="GCP" width="60" height="60" />
-      <br />
-      <span style="font-size: 0.9em;">Google Cloud Platform (GCP)</span>
-    </div>
-
-    <!-- Machine Learning -->
-    <div style="border: 2px solid #ddd; border-radius: 10px; padding: 20px; width: 150px; text-align: center; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="60" height="60" />
-      <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Huggingface" width="60" height="60" />
-      <br />
-      <span style="font-size: 0.9em;">PyTorch &nbsp;&nbsp;&nbsp;&nbsp; Huggingface</span>
-    </div>
-
-  </div>
-
-</div>
 
 
 

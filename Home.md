@@ -29,69 +29,57 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 
 ### Languages and Tools
 
-### Languages and Tools
-
-### Languages and Tools
-
-<table style="width: 100%; text-align: center; border-collapse: collapse;">
-
+<table>
   <!-- Table Headers -->
   <tr>
-    <th style="border: 2px solid #ddd; padding: 10px;">Backend</th>
-    <th style="border: 2px solid #ddd; padding: 10px;">Frontend</th>
-    <th style="border: 2px solid #ddd; padding: 10px;">Database</th>
-    <th style="border: 2px solid #ddd; padding: 10px;">API</th>
-    <th style="border: 2px solid #ddd; padding: 10px;">Cloud Hosting</th>
-    <th style="border: 2px solid #ddd; padding: 10px;">Machine Learning</th>
+    <th>Backend</th>
+    <th>Frontend</th>
+    <th>Database</th>
+    <th>API</th>
+    <th>Cloud Hosting</th>
+    <th>Machine Learning</th>
   </tr>
 
-  <!-- Table Content: Icons and Descriptions -->
+  <!-- Table Content -->
   <tr>
-    <!-- Backend -->
-    <td style="border: 2px solid #ddd; padding: 20px;">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" width="50" height="50" style="margin: 10px;" />
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="ExpressJS" width="50" height="50" style="margin: 10px;" />
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" width="50" height="50" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="ExpressJS" width="50" height="50" />
       <br />
-      <span style="font-size: 0.9em;">Flask &nbsp;&nbsp;&nbsp;&nbsp; ExpressJS</span>
+      Flask &nbsp;&nbsp;&nbsp;&nbsp; ExpressJS
     </td>
 
-    <!-- Frontend -->
-    <td style="border: 2px solid #ddd; padding: 20px;">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="ReactJS" width="50" height="50" style="margin: 10px;" />
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="ReactJS" width="50" height="50" />
       <br />
-      <span style="font-size: 0.9em;">ReactJS</span>
+      ReactJS
     </td>
 
-    <!-- Database -->
-    <td style="border: 2px solid #ddd; padding: 20px;">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="50" height="50" style="margin: 10px;" />
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="50" height="50" />
       <br />
-      <span style="font-size: 0.9em;">MongoDB</span>
+      MongoDB
     </td>
 
-    <!-- API -->
-    <td style="border: 2px solid #ddd; padding: 20px;">
-      <img src="https://img.icons8.com/color/48/000000/api-settings.png" alt="NewsAPI" width="50" height="50" style="margin: 10px;" />
+    <td>
+      <img src="https://img.icons8.com/color/48/000000/api-settings.png" alt="NewsAPI" width="50" height="50" />
       <br />
-      <span style="font-size: 0.9em;">NewsAPI</span>
+      NewsAPI
     </td>
 
-    <!-- Cloud Hosting -->
-    <td style="border: 2px solid #ddd; padding: 20px;">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" alt="GCP" width="50" height="50" style="margin: 10px;" />
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" alt="GCP" width="50" height="50" />
       <br />
-      <span style="font-size: 0.9em;">Google Cloud Platform (GCP)</span>
+      Google Cloud Platform (GCP)
     </td>
 
-    <!-- Machine Learning -->
-    <td style="border: 2px solid #ddd; padding: 20px;">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="50" height="50" style="margin: 10px;" />
-      <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Huggingface" width="50" height="50" style="margin: 10px;" />
+    <td>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="50" height="50" />
+      <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Huggingface" width="50" height="50" />
       <br />
-      <span style="font-size: 0.9em;">PyTorch &nbsp;&nbsp;&nbsp;&nbsp; Huggingface</span>
+      PyTorch &nbsp;&nbsp;&nbsp;&nbsp; Huggingface
     </td>
   </tr>
-
 </table>
 
 

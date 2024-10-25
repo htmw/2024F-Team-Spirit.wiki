@@ -1,5 +1,10 @@
 # SentimentPulse - Pace University Capstone Project
 
+<div align="center">
+  <img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/diagrams/SentimentPlus.png" alt="SentimentPulse Logo" width="200">
+  <h3>Contact: <a href="mailto:spiritteam669@gmail.com">spiritteam669@gmail.com</a></h3>
+</div>
+
 ***
 
 ## Project Description
@@ -14,20 +19,39 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sandhya.jpeg" width="250"><br />Sandhya Reddy Kallem </td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Dhruv.jpeg" width="250"><br />Dhruv Maheshbhai Ranpariya </td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Yashwantha.jpeg" width="250"><br />Yashwanth Thalla </td>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sandhya.jpeg" width="250"><br />
+      Sandhya Reddy Kallem <br />
+      <a href="mailto:sk44000n@pace.edu">sk44000n@pace.edu</a>
+    </td>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Dhruv.jpeg" width="250"><br />
+      Dhruv Maheshbhai Ranpariya <br />
+      <a href="mailto:dr46704n@pace.edu">dr46704n@pace.edu</a>
+    </td>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Yashwantha.jpeg" width="250"><br />
+      Yashwanth Thalla <br />
+      <a href="mailto:yt73563n@pace.edu">yt73563n@pace.edu</a>
+    </td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Hema.jpeg" width="250"><br />Hema Durga Prasad Chittala </td>
-    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sravan.jpeg" width="250"><br />Sravan Kumar Ganji</td>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Hema.jpeg" width="250"><br />
+      Hema Durga Prasad Chittala <br />
+      <a href="mailto:hc63409n@pace.edu">hc63409n@pace.edu</a>
+    </td>
+    <td align="center" valign="center">
+      <img src="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sravan.jpeg" width="250"><br />
+      Sravan Kumar Ganji <br />
+      <a href="mailto:sg66926n@pace.edu">sg66926n@pace.edu</a>
+    </td>
   </tr>
 </table>
 
+
 ***
 
-
-### Languages and Tools
 
 ### Languages and Tools
 
@@ -46,12 +70,30 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 <br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%200.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%200.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
+2. [Watch Deliverable 1 Presentation Video](https://youtu.be/JnSQ3p_vWjA) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/sprint%201%20video%20presentation.mp4">Download Deliverable 1 Video</a>
+<br />2a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%201.pdf)
+<br />2b. <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br />2c. [Link to Sprint 1 Source Code](https://github.com/htmw/2024F-Team-Spirit/tree/main/code)
+
+### Sprint Burndown Charts and Completed Tasks
+#### Sprint 1 Burndown Chart and Completed Tasks
+[Sprint 1 Burndown Chart](https://github.com/htmw/2024F-Team-Spirit/blob/main/diagrams/burndown%20chart%20sprint%201.png) | [Completed Tasks](https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%201%20Stories%20Completed.pdf)
 
 ### Retrospective
 1. [Watch Deliverable 0 Retrospective Video](https://youtu.be/Zk-C3gfw-lc) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%200%20Retrospective.mp4">Download Deliverable 0 Retrospective Video</a>
+
+1. [Watch Deliverable 1 Retrospective Video](https://youtu.be/8ESvzUNfSZk) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/retrospective%201%20.mp4">Download Deliverable 1 Retrospective Video</a>
 ### Team Working Agreement
 
-[Team Working Agreement as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Team%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Team%20Agreement.docx">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/diagrams/Team%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/diagrams/Team%20Agreement.docx">Download Team Working Agreement as Word Document</a>
+
+Diagrams
+<br />[Architecture Diagram](https://github.com/htmw/2024F-Team-Spirit/blob/main/diagrams/architecture%20diagram.png)
+<br />[Sequence Diagram](https://github.com/htmw/2024F-Team-Spirit/blob/main/diagrams/seqeucne%20diagram.png)
+<br />[Context Diagram](https://github.com/htmw/2024F-Team-Spirit/blob/main/diagrams/context%20diagram.png)
+<br />[ER Diagram](https://github.com/htmw/2024F-Team-Spirit/blob/main/diagrams/er%20diagram.png)
+<br />[State Diagram](https://github.com/htmw/2024F-Team-Spirit/blob/main/diagrams/state%20diagram.png)
+<br />[Class Diagram](https://github.com/htmw/2024F-Team-Spirit/blob/main/diagrams/class%20diagram.png)
 
 ***
 
@@ -64,3 +106,12 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 [Persona 2](https://github.com/htmw/2024F-Team-Spirit/blob/main/persona%202.png)
 <br/> 
 [Persona 3](https://github.com/htmw/2024F-Team-Spirit/blob/main/persona%203.png)
+<br />
+
+#### User Stories and Acceptance Criteria
+<br />
+[View Product User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/User%20Stories.pdf) | [Download User Stories and Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024F-Team-Spirit/blob/main/User%20Stories.xlsx)
+
+#### Test Cases Sprint wise
+<br />
+[View Product Test Case Sprint 1 Spreadsheet as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Team%20Agreement.pdf) | [Download Product Test Case Sprint 1 as Excel Workbook](https://github.com/htmw/2024F-Team-Spirit/blob/main/Test%20Case%20Sprint%201.xlsx)

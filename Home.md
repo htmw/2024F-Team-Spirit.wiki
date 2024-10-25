@@ -29,65 +29,69 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 
 ### Languages and Tools
 
-<div style="display: flex; flex-direction: row; justify-content: center; flex-wrap: wrap; gap: 30px;">
-  
-  <!-- Backend -->
-  <div style="border: 2px solid #ddd; border-radius: 10px; padding: 20px; width: 180px; text-align: center; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
-    <strong style="font-size: 1.2em;">Backend</strong>
-    <br />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" width="60" height="60" style="margin: 10px;"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="ExpressJS" width="60" height="60" style="margin: 10px;"/>
-    <br />
-    <span style="font-size: 0.9em;">Flask &nbsp;&nbsp;&nbsp;&nbsp; ExpressJS</span>
-  </div>
+### Languages and Tools
 
-  <!-- Frontend -->
-  <div style="border: 2px solid #ddd; border-radius: 10px; padding: 20px; width: 180px; text-align: center; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
-    <strong style="font-size: 1.2em;">Frontend</strong>
-    <br />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="ReactJS" width="60" height="60" style="margin: 10px;"/>
-    <br />
-    <span style="font-size: 0.9em;">ReactJS</span>
-  </div>
+<table style="width: 100%; text-align: center; border-collapse: collapse;">
 
-  <!-- Database -->
-  <div style="border: 2px solid #ddd; border-radius: 10px; padding: 20px; width: 180px; text-align: center; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
-    <strong style="font-size: 1.2em;">Database</strong>
-    <br />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="60" height="60" style="margin: 10px;"/>
-    <br />
-    <span style="font-size: 0.9em;">MongoDB</span>
-  </div>
+  <!-- Table Headers -->
+  <tr>
+    <th style="border: 2px solid #ddd; padding: 10px;">Backend</th>
+    <th style="border: 2px solid #ddd; padding: 10px;">Frontend</th>
+    <th style="border: 2px solid #ddd; padding: 10px;">Database</th>
+    <th style="border: 2px solid #ddd; padding: 10px;">API</th>
+    <th style="border: 2px solid #ddd; padding: 10px;">Cloud Hosting</th>
+    <th style="border: 2px solid #ddd; padding: 10px;">Machine Learning</th>
+  </tr>
 
-  <!-- API -->
-  <div style="border: 2px solid #ddd; border-radius: 10px; padding: 20px; width: 180px; text-align: center; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
-    <strong style="font-size: 1.2em;">API</strong>
-    <br />
-    <img src="https://img.icons8.com/color/48/000000/api-settings.png" alt="NewsAPI" width="60" height="60" style="margin: 10px;"/>
-    <br />
-    <span style="font-size: 0.9em;">NewsAPI</span>
-  </div>
+  <!-- Table Content: Icons and Descriptions -->
+  <tr>
+    <!-- Backend -->
+    <td style="border: 2px solid #ddd; padding: 20px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask" width="50" height="50" style="margin: 10px;" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="ExpressJS" width="50" height="50" style="margin: 10px;" />
+      <br />
+      <span style="font-size: 0.9em;">Flask &nbsp;&nbsp;&nbsp;&nbsp; ExpressJS</span>
+    </td>
 
-  <!-- Cloud Hosting -->
-  <div style="border: 2px solid #ddd; border-radius: 10px; padding: 20px; width: 180px; text-align: center; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
-    <strong style="font-size: 1.2em;">Cloud Hosting</strong>
-    <br />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" alt="GCP" width="60" height="60" style="margin: 10px;"/>
-    <br />
-    <span style="font-size: 0.9em;">Google Cloud Platform (GCP)</span>
-  </div>
+    <!-- Frontend -->
+    <td style="border: 2px solid #ddd; padding: 20px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="ReactJS" width="50" height="50" style="margin: 10px;" />
+      <br />
+      <span style="font-size: 0.9em;">ReactJS</span>
+    </td>
 
-  <!-- Machine Learning -->
-  <div style="border: 2px solid #ddd; border-radius: 10px; padding: 20px; width: 180px; text-align: center; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
-    <strong style="font-size: 1.2em;">Machine Learning</strong>
-    <br />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="60" height="60" style="margin: 10px;"/>
-    <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Huggingface" width="60" height="60" style="margin: 10px;"/>
-    <br />
-    <span style="font-size: 0.9em;">PyTorch &nbsp;&nbsp;&nbsp;&nbsp; Huggingface</span>
-  </div>
+    <!-- Database -->
+    <td style="border: 2px solid #ddd; padding: 20px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="50" height="50" style="margin: 10px;" />
+      <br />
+      <span style="font-size: 0.9em;">MongoDB</span>
+    </td>
 
-</div>
+    <!-- API -->
+    <td style="border: 2px solid #ddd; padding: 20px;">
+      <img src="https://img.icons8.com/color/48/000000/api-settings.png" alt="NewsAPI" width="50" height="50" style="margin: 10px;" />
+      <br />
+      <span style="font-size: 0.9em;">NewsAPI</span>
+    </td>
+
+    <!-- Cloud Hosting -->
+    <td style="border: 2px solid #ddd; padding: 20px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" alt="GCP" width="50" height="50" style="margin: 10px;" />
+      <br />
+      <span style="font-size: 0.9em;">Google Cloud Platform (GCP)</span>
+    </td>
+
+    <!-- Machine Learning -->
+    <td style="border: 2px solid #ddd; padding: 20px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="50" height="50" style="margin: 10px;" />
+      <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Huggingface" width="50" height="50" style="margin: 10px;" />
+      <br />
+      <span style="font-size: 0.9em;">PyTorch &nbsp;&nbsp;&nbsp;&nbsp; Huggingface</span>
+    </td>
+  </tr>
+
+</table>
+
 
 ## CS691 - Fall 2022 Deliverables
 

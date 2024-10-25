@@ -109,10 +109,8 @@ Diagrams
 <br />
 
 #### User Stories and Acceptance Criteria
-<br />
 [View Product User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/User%20Stories.pdf) | [Download User Stories and Acceptance Criteria as Excel Workbook](https://github.com/htmw/2024F-Team-Spirit/blob/main/User%20Stories.xlsx)
 
 #### Test Cases Sprint wise
-<br />
 [View Product Test Case Sprint 1 Spreadsheet as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Test%20Case%20Sprint%201.pdf) | [Download Product Test Case Sprint 1 as Excel Workbook](https://github.com/htmw/2024F-Team-Spirit/blob/main/Test%20Case%20Sprint%201.xlsx)
 

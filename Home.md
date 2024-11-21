@@ -123,4 +123,6 @@ Diagrams
 
 #### Test Cases Sprint wise
 [View Product Test Case Sprint 1 Spreadsheet as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Test%20Case%20Sprint%201.pdf) | [Download Product Test Case Sprint 1 as Excel Workbook](https://github.com/htmw/2024F-Team-Spirit/blob/main/Test%20Case%20Sprint%201.xlsx)
+<br />
+[View Product Test Case Sprint 2 Spreadsheet as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Test%20Case%20Sprint%201.pdf) | [Download Product Test Case Sprint 2 as Excel Workbook](https://github.com/htmw/2024F-Team-Spirit/blob/main/Test%20Case%20Sprint%201.xlsx)
 

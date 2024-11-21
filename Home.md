@@ -75,14 +75,24 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 <br />2b. <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 <br />2c. [Link to Sprint 1 Source Code](https://github.com/htmw/2024F-Team-Spirit/tree/main/code)
 
+3. [Watch Deliverable 2 Presentation Video](https://youtu.be/JnSQ3p_vWjA) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/sprint%201%20video%20presentation.mp4">Download Deliverable 2 Video</a>
+<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%201.pdf)
+<br />2b. <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%201.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />2c. [Link to Sprint 2 Source Code](https://github.com/htmw/2024F-Team-Spirit/tree/main/code)
+
 ### Sprint Burndown Charts and Completed Tasks
 #### Sprint 1 Burndown Chart and Completed Tasks
 [Sprint 1 Burndown Chart](https://github.com/htmw/2024F-Team-Spirit/blob/main/diagrams/burndown%20chart%20sprint%201.png) | [Completed Tasks](https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%201%20Stories%20Completed.pdf)
 
-### Retrospective
-1. [Watch Deliverable 0 Retrospective Video](https://youtu.be/Zk-C3gfw-lc) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%200%20Retrospective.mp4">Download Deliverable 0 Retrospective Video</a>
+#### Sprint 2 Burndown Chart and Completed Tasks
+[Sprint 2 Burndown Chart](https://github.com/htmw/2024F-Team-Spirit/blob/main/diagrams/burndown%20chart%20sprint%201.png) | [Completed Tasks](https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%201%20Stories%20Completed.pdf)
 
-1. [Watch Deliverable 1 Retrospective Video](https://youtu.be/8ESvzUNfSZk) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/retrospective%201%20.mp4">Download Deliverable 1 Retrospective Video</a>
+### Retrospective
+1. [Watch Deliverable 0 Retrospective Video](https://youtu.be/Zk-C3gfw-lc) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%200%20Retrospective.mp4">Download Deliverable 0 Retrospective Video</a><br />
+
+2. [Watch Deliverable 1 Retrospective Video](https://youtu.be/8ESvzUNfSZk) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/retrospective%201%20.mp4">Download Deliverable 1 Retrospective Video</a><br />
+
+3. [Watch Deliverable 1 Retrospective Video](https://youtu.be/8ESvzUNfSZk) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/retrospective%201%20.mp4">Download Deliverable 1 Retrospective Video</a>
 ### Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/diagrams/Team%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/diagrams/Team%20Agreement.docx">Download Team Working Agreement as Word Document</a>

@@ -97,7 +97,7 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 3. [Watch Deliverable 2 Retrospective Video](https://youtu.be/xVXE2OtFCdA?si=wtR4LiUxFQ3a_LFw) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%20%202%20Retrospective%20Team%201%20Team%20Spirit.mp4">Download Deliverable 2 Retrospective Video</a>
 
 ### Sprint Planning
-1. [Watch Deliverable 1 Sprint Planning Video](https://youtu.be/SmuJVbhMCMY?si=zAYIDJUt9qWOZx2K) | <a id="raw-url" [href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%200%20Retrospective.mp4](https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%201%20Planning.mp4)">Download Deliverable 1 Sprint Planning Video</a><br />
+1. [Watch Deliverable 1 Sprint Planning Video](https://youtu.be/SmuJVbhMCMY?si=zAYIDJUt9qWOZx2K) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%201%20Planning.mp4">Download Deliverable 1 Sprint Planning Video</a><br />
 
 2. [Watch Deliverable 2 Sprint Planning Video](https://www.youtube.com/watch?v=i7UrujMMGTo&feature=youtu.bek) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%202%20planning.mp4">Download Deliverable 2 Sprint Planning Video</a><br />
 ### Team Working Agreement

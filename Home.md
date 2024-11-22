@@ -73,26 +73,28 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 2. [Watch Deliverable 1 Presentation Video](https://youtu.be/JnSQ3p_vWjA) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/sprint%201%20video%20presentation.mp4">Download Deliverable 1 Video</a>
 <br />2a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%201.pdf)
 <br />2b. <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
-<br />2c. [Link to Sprint 1 Source Code](https://github.com/htmw/2024F-Team-Spirit/tree/main/code)
+<br />2c. [Watch Demo 1](https://youtu.be/K9S6Lwhp4Q0?si=L9ky9TvJVJfl0IYP) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint1%20Demo.mp4">Download Demo 1</a>
+<br />4c. [Link to Sprint 1 Source Code](https://github.com/htmw/2024F-Team-Spirit/tree/main/code)
 
-3. [Watch Deliverable 2 Presentation Video](https://youtu.be/JnSQ3p_vWjA) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/sprint%201%20video%20presentation.mp4">Download Deliverable 2 Video</a>
-<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%201.pdf)
-<br />2b. <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%201.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
-<br />2c. [Link to Sprint 2 Source Code](https://github.com/htmw/2024F-Team-Spirit/tree/main/code)
+3. [Watch Deliverable 2 Presentation Video](https://youtu.be/sXzHqTQ8vpI?si=8TmA8xaMEPDtLrWP) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%202%20Presentation%20-%20Team1%20Team%20Spirit.mp4">Download Deliverable 2 Video</a>
+<br />3a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%202.pdf)
+<br />3b. <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />3c. [Watch Demo 2](https://youtu.be/W6WK1zX1Jdk?si=_HWoLz-ghcu-G9Gs) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%202%20Demo.mp4">Download Demo 2</a>
+<br />3d. [Link to Sprint 2 Source Code](https://github.com/htmw/2024F-Team-Spirit/tree/main/code)
 
 ### Sprint Burndown Charts and Completed Tasks
 #### Sprint 1 Burndown Chart and Completed Tasks
 [Sprint 1 Burndown Chart](https://github.com/htmw/2024F-Team-Spirit/blob/main/diagrams/burndown%20chart%20sprint%201.png) | [Completed Tasks](https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%201%20Stories%20Completed.pdf)
 
 #### Sprint 2 Burndown Chart and Completed Tasks
-[Sprint 2 Burndown Chart](https://github.com/htmw/2024F-Team-Spirit/blob/main/diagrams/burndown%20chart%20sprint%201.png) | [Completed Tasks](https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%201%20Stories%20Completed.pdf)
+[Sprint 2 Burndown Chart](https://github.com/htmw/2024F-Team-Spirit/blob/main/burndown%20chart%20sprint%202.png) | [Completed Tasks](https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%202%20Completed.pdf)
 
 ### Retrospective
 1. [Watch Deliverable 0 Retrospective Video](https://youtu.be/Zk-C3gfw-lc) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%200%20Retrospective.mp4">Download Deliverable 0 Retrospective Video</a><br />
 
 2. [Watch Deliverable 1 Retrospective Video](https://youtu.be/8ESvzUNfSZk) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/retrospective%201%20.mp4">Download Deliverable 1 Retrospective Video</a><br />
 
-3. [Watch Deliverable 1 Retrospective Video](https://youtu.be/8ESvzUNfSZk) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/retrospective%201%20.mp4">Download Deliverable 1 Retrospective Video</a>
+3. [Watch Deliverable 2 Retrospective Video](https://youtu.be/xVXE2OtFCdA?si=wtR4LiUxFQ3a_LFw) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%20%202%20Retrospective%20Team%201%20Team%20Spirit.mp4">Download Deliverable 2 Retrospective Video</a>
 ### Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/diagrams/Team%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/diagrams/Team%20Agreement.docx">Download Team Working Agreement as Word Document</a>
@@ -124,5 +126,5 @@ Diagrams
 #### Test Cases Sprint wise
 [View Product Test Case Sprint 1 Spreadsheet as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Test%20Case%20Sprint%201.pdf) | [Download Product Test Case Sprint 1 as Excel Workbook](https://github.com/htmw/2024F-Team-Spirit/blob/main/Test%20Case%20Sprint%201.xlsx)
 <br />
-[View Product Test Case Sprint 2 Spreadsheet as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Test%20Case%20Sprint%201.pdf) | [Download Product Test Case Sprint 2 as Excel Workbook](https://github.com/htmw/2024F-Team-Spirit/blob/main/Test%20Case%20Sprint%201.xlsx)
+[View Product Test Case Sprint 2 Spreadsheet as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Test%20Case%202.pdf) | [Download Product Test Case Sprint 2 as Excel Workbook](https://github.com/htmw/2024F-Team-Spirit/blob/main/Test%20Case%202.xlsx)
 

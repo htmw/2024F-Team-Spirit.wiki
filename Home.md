@@ -95,6 +95,11 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 2. [Watch Deliverable 1 Retrospective Video](https://youtu.be/8ESvzUNfSZk) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/retrospective%201%20.mp4">Download Deliverable 1 Retrospective Video</a><br />
 
 3. [Watch Deliverable 2 Retrospective Video](https://youtu.be/xVXE2OtFCdA?si=wtR4LiUxFQ3a_LFw) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%20%202%20Retrospective%20Team%201%20Team%20Spirit.mp4">Download Deliverable 2 Retrospective Video</a>
+
+### Sprint Planning
+1. [Watch Deliverable 1 Sprint Planning Video](https://youtu.be/SmuJVbhMCMY?si=zAYIDJUt9qWOZx2K) | <a id="raw-url" [href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%200%20Retrospective.mp4](https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%201%20Planning.mp4)">Download Deliverable 1 Sprint Planning Video</a><br />
+
+2. [Watch Deliverable 2 Sprint Planning Video](https://www.youtube.com/watch?v=i7UrujMMGTo&feature=youtu.bek) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%202%20planning.mp4">Download Deliverable 2 Sprint Planning Video</a><br />
 ### Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/diagrams/Team%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/diagrams/Team%20Agreement.docx">Download Team Working Agreement as Word Document</a>
@@ -113,11 +118,11 @@ Diagrams
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1](https://github.com/htmw/2024F-Team-Spirit/blob/main/persona%201.png)
+[Persona 1](https://github.com/htmw/2024F-Team-Spirit/blob/main/persona1.png)
 <br/>
-[Persona 2](https://github.com/htmw/2024F-Team-Spirit/blob/main/persona%202.png)
+[Persona 2](https://github.com/htmw/2024F-Team-Spirit/blob/main/persona2.png)
 <br/> 
-[Persona 3](https://github.com/htmw/2024F-Team-Spirit/blob/main/persona%203.png)
+[Persona 3](https://github.com/htmw/2024F-Team-Spirit/blob/main/persona3.png)
 <br />
 
 #### User Stories and Acceptance Criteria

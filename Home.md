@@ -60,6 +60,9 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 | ![Flask](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg) <br> Flask | ![ReactJS](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg) <br> ReactJS | ![MongoDB](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg) <br> MongoDB | ![NewsAPI](https://img.icons8.com/color/48/000000/api-settings.png) <br> NewsAPI | ![GCP](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg) <br> GCP | ![PyTorch](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg) ![Huggingface](https://huggingface.co/front/assets/huggingface_logo-noborder.svg) <br> PyTorch & Huggingface |
 
 
+### Technical Paper
+[Read Technical Paper](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20Technical%20Paper.docx">Download Technical Paper</a>
+
 
 
 ## CS691 - Fall 2022 Deliverables

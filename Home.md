@@ -67,7 +67,7 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 [View User Manual as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20User%20Manual.pdf)
 [Download User Manual as Word Document](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20User%20Manual.docx)
 ### Deployment Manual
-[View Deployment Manual as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20Deployment%20Manual.pdf)
+[View Deployment Manual as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20Deployment%20Manual.pdf) |
 [Download Deployment Manual as Word Document](hhttps://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20Deployment%20Manual.docx)
 ### API Documentation
 [View API Documentation as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20User%20Manual.pdf)

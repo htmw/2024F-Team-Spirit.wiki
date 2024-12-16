@@ -59,24 +59,26 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 | ![Flask](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg) <br> Flask | ![ReactJS](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg) <br> ReactJS | ![MongoDB](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg) <br> MongoDB | ![NewsAPI](https://img.icons8.com/color/48/000000/api-settings.png) <br> NewsAPI | ![GCP](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg) <br> GCP | ![PyTorch](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg) ![Huggingface](https://huggingface.co/front/assets/huggingface_logo-noborder.svg) <br> PyTorch & Huggingface |
 
 ## Sentiment Pulse Final Application Artifacts
+
 ### Final MVP Demo
 [Watch MVP Demo Video](https://youtu.be/j8d9o1hngmc) | [Download MVP Demo Video](https://github.com/htmw/2024F-Team-Spirit/blob/main/DEMO%204%20Team%201%20Team%20Spirit.mp4)
 
 ### Application Manuals
-### User Manual
-[View User Manual as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20User%20Manual.pdf)
-[Download User Manual as Word Document](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20User%20Manual.docx)
-### Deployment Manual
-[View Deployment Manual as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20Deployment%20Manual.pdf) |
-[Download Deployment Manual as Word Document](hhttps://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20Deployment%20Manual.docx)
-### API Documentation
-[View API Documentation as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20User%20Manual.pdf)
-[Download API Documentation as Word Document](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20User%20Manual.docx)
+
+#### User Manual
+[View User Manual as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20User%20Manual.pdf) | [Download User Manual as Word Document](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20User%20Manual.docx)
+
+#### Deployment Manual
+[View Deployment Manual as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20Deployment%20Manual.pdf) | [Download Deployment Manual as Word Document](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20Deployment%20Manual.docx)
+
+#### API Documentation
+[View API Documentation as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20User%20Manual.pdf) | [Download API Documentation as Word Document](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20User%20Manual.docx)
+
 ### Sentiment Pulse Technical Paper
-[Read Technical Paper](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20Technical%20Paper.docx">Download Technical Paper</a>
+[Read Technical Paper](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20Technical%20Paper.pdf) | [Download Technical Paper](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20Technical%20Paper.docx)
 
 
-## CS691 - Fall 2022 Deliverables
+## CS691 - Fall 2024 Deliverables
 
 
 ### Presentations (Sprint Reviews)
@@ -96,7 +98,7 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 <br />3c. [Watch Demo 2](https://youtu.be/W6WK1zX1Jdk?si=_HWoLz-ghcu-G9Gs) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%202%20Demo.mp4">Download Demo 2</a>
 <br />3d. [Link to Sprint 2 Source Code](https://github.com/htmw/2024F-Team-Spirit/tree/main/code)
 
-4. [Watch Deliverable 3 Presentation Video](https://youtu.be/sXzHqTQ8vpI?si=8TmA8xaMEPDtLrWP) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%202%20Presentation%20-%20Team1%20Team%20Spirit.mp4">Download Deliverable 3 Video</a>
+4. [Watch Deliverable 3 Presentation Video](https://youtu.be/fhHtViYR4V8) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%203%20presentation%20-%20Team%201%20Team%20Spirit.mp4">Download Deliverable 3 Video</a>
 <br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%203.pdf)
 <br />3b. <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%203.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br />3c. [Watch Demo 3](https://youtu.be/j8d9o1hngmc) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/DEMO%204%20Team%201%20Team%20Spirit.mp4">Download Demo 3</a>
@@ -109,6 +111,9 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 #### Sprint 2 Burndown Chart and Completed Tasks
 [Sprint 2 Burndown Chart](https://github.com/htmw/2024F-Team-Spirit/blob/main/burndown%20chart%20sprint%202.png) | [Completed Tasks](https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%202%20Completed.pdf)
 
+#### Sprint 3 Burndown Chart and Completed Tasks
+[Sprint 3 Burndown Chart](https://github.com/htmw/2024F-Team-Spirit/blob/main/burndown%20chart%20sprint%203.png)
+
 ### Retrospective
 1. [Watch Deliverable 0 Retrospective Video](https://youtu.be/Zk-C3gfw-lc) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%200%20Retrospective.mp4">Download Deliverable 0 Retrospective Video</a><br />
 
@@ -116,10 +121,14 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 
 3. [Watch Deliverable 2 Retrospective Video](https://youtu.be/xVXE2OtFCdA?si=wtR4LiUxFQ3a_LFw) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%20%202%20Retrospective%20Team%201%20Team%20Spirit.mp4">Download Deliverable 2 Retrospective Video</a>
 
+4. [Watch Deliverable 3 Retrospective Video](https://www.youtube.com/watch?v=Kcf_A2Y-F4I) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Spirint%203%20Retrospective%20Team%201%20Team%20Spirit.mp4">Download Deliverable 3 Retrospective Video</a>
+
 ### Sprint Planning
 1. [Watch Deliverable 1 Sprint Planning Video](https://youtu.be/SmuJVbhMCMY?si=zAYIDJUt9qWOZx2K) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%201%20Planning.mp4">Download Deliverable 1 Sprint Planning Video</a><br />
 
 2. [Watch Deliverable 2 Sprint Planning Video](https://www.youtube.com/watch?v=i7UrujMMGTo&feature=youtu.bek) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%202%20planning.mp4">Download Deliverable 2 Sprint Planning Video</a><br />
+
+2. [Watch Deliverable 3 Sprint Planning Video](https://youtu.be/LNsG6CNXhZg) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%203%20Planning%20-%20Team%201%20Team%20Spirit.mp4">Download Deliverable 3 Sprint Planning Video</a><br />
 ### Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/diagrams/Team%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/diagrams/Team%20Agreement.docx">Download Team Working Agreement as Word Document</a>
@@ -152,4 +161,5 @@ Diagrams
 [View Product Test Case Sprint 1 Spreadsheet as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Test%20Case%20Sprint%201.pdf) | [Download Product Test Case Sprint 1 as Excel Workbook](https://github.com/htmw/2024F-Team-Spirit/blob/main/Test%20Case%20Sprint%201.xlsx)
 <br />
 [View Product Test Case Sprint 2 Spreadsheet as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Test%20Case%202.pdf) | [Download Product Test Case Sprint 2 as Excel Workbook](https://github.com/htmw/2024F-Team-Spirit/blob/main/Test%20Case%202.xlsx)
-
+<br />
+[View Product Test Case Sprint 3 Spreadsheet as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/test%20case%203.pdf) | [Download Product Test Case Sprint 3 as Excel Workbook](https://github.com/htmw/2024F-Team-Spirit/blob/main/test%20case%203.xlsx)

@@ -52,17 +52,28 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 
 ***
 
-
 ### Languages and Tools
 
 | Backend | Frontend | Database | API | Cloud Hosting | Machine Learning |
 | ------- | -------- | -------- | --- | ------------- | ---------------- |
 | ![Flask](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg) <br> Flask | ![ReactJS](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg) <br> ReactJS | ![MongoDB](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg) <br> MongoDB | ![NewsAPI](https://img.icons8.com/color/48/000000/api-settings.png) <br> NewsAPI | ![GCP](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg) <br> GCP | ![PyTorch](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg) ![Huggingface](https://huggingface.co/front/assets/huggingface_logo-noborder.svg) <br> PyTorch & Huggingface |
 
+## Sentiment Pulse Final Application Artifacts
+### Final MVP Demo
+[Watch MVP Demo Video](https://youtu.be/j8d9o1hngmc) | [Download MVP Demo Video](https://github.com/htmw/2024F-Team-Spirit/blob/main/DEMO%204%20Team%201%20Team%20Spirit.mp4)
 
-### Technical Paper
+### Application Manuals
+### User Manual
+[View User Manual as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20User%20Manual.pdf)
+[Download User Manual as Word Document](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20User%20Manual.docx)
+### Deployment Manual
+[View Deployment Manual as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20Deployment%20Manual.pdf)
+[Download Deployment Manual as Word Document](hhttps://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20Deployment%20Manual.docx)
+### API Documentation
+[View API Documentation as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20User%20Manual.pdf)
+[Download API Documentation as Word Document](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20User%20Manual.docx)
+### Sentiment Pulse Technical Paper
 [Read Technical Paper](https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/SentimentPulse%20Technical%20Paper.docx">Download Technical Paper</a>
-
 
 
 ## CS691 - Fall 2022 Deliverables
@@ -84,6 +95,12 @@ The SentimentPulse app is a sort of news aggregator, enmeshed with AI-driven sen
 <br />3b. <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />3c. [Watch Demo 2](https://youtu.be/W6WK1zX1Jdk?si=_HWoLz-ghcu-G9Gs) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%202%20Demo.mp4">Download Demo 2</a>
 <br />3d. [Link to Sprint 2 Source Code](https://github.com/htmw/2024F-Team-Spirit/tree/main/code)
+
+4. [Watch Deliverable 3 Presentation Video](https://youtu.be/sXzHqTQ8vpI?si=8TmA8xaMEPDtLrWP) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%202%20Presentation%20-%20Team1%20Team%20Spirit.mp4">Download Deliverable 3 Video</a>
+<br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%203.pdf)
+<br />3b. <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/Sprint%203.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
+<br />3c. [Watch Demo 3](https://youtu.be/j8d9o1hngmc) | <a id="raw-url" href="https://github.com/htmw/2024F-Team-Spirit/blob/main/DEMO%204%20Team%201%20Team%20Spirit.mp4">Download Demo 3</a>
+<br />3d. [Link to Sprint 3 Source Code](https://github.com/htmw/2024F-Team-Spirit/tree/main/code)
 
 ### Sprint Burndown Charts and Completed Tasks
 #### Sprint 1 Burndown Chart and Completed Tasks
